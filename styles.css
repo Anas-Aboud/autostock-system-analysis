@@ -136,7 +136,7 @@ h2 { margin-bottom: 0; font-size: 1.12rem; letter-spacing: -.025em; }
 .filters { display: flex; gap: 5px; padding: 4px; border-radius: 9px; background: #f3f4f8; }
 .filter { padding: 7px 11px; border: 0; border-radius: 7px; background: transparent; color: #838a9d; font-size: .68rem; font-weight: 700; }
 .filter.active { background: #fff; color: #2d3447; box-shadow: 0 2px 7px rgba(24,30,52,.08); }
-.table-wrap { overflow-x: auto; margin-top: 18px; }
+.table-wrap { position: relative; overflow-x: auto; margin-top: 18px; }
 table { width: 100%; border-collapse: collapse; font-size: .72rem; }
 th { padding: 11px 10px; border-bottom: 1px solid var(--line); color: #999faf; font-size: .62rem; letter-spacing: .06em; text-align: left; text-transform: uppercase; }
 td { padding: 13px 10px; border-bottom: 1px solid #f0f1f5; color: #626a7e; }

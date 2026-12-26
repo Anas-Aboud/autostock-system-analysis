@@ -38,7 +38,7 @@ document.getElementById("confirm-restock").addEventListener("click", (event) => 
   if (!quantityInput.checkValidity()) return;
   event.preventDefault();
   dialog.close();
-  message.textContent = `Request created for ${quantityInput.value} units of ${selectedItem}.`;
+  message.textContent = `Simulated request for ${quantityInput.value} units of ${selectedItem}.`;
 });
 
 document.querySelectorAll(".nav-item").forEach((button) => {
@@ -66,8 +66,10 @@ catalogSearch.addEventListener("input", () => {
   document.querySelectorAll(".product-card").forEach((card) => {
     card.hidden = !card.textContent.toLowerCase().includes(query);
   });
+  const count = document.querySelectorAll(".product-card:not([hidden])").length;
+  document.querySelector(".catalog-toolbar > span").textContent = `${count} product${count === 1 ? "" : "s"}`;
 });
 
 const initialScreen = `${window.location.hash.slice(1)}-screen`;
-const initialButton = document.querySelector(`[data-screen="${initialScreen}"]`);
+const initialButton = [...document.querySelectorAll(".nav-item")].find(button => button.dataset.screen === initialScreen);
 if (initialButton) initialButton.click();

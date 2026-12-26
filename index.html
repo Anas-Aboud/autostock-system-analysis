@@ -42,7 +42,7 @@
             <h1 id="page-title">Inventory overview</h1>
           </div>
           <div class="topbar-actions">
-            <button class="icon-button" type="button" aria-label="Notifications">
+            <button class="icon-button" type="button" aria-label="Notifications unavailable in demo" disabled>
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M7 10a5 5 0 0 1 10 0v3.5l1.6 2.5H5.4L7 13.5V10Z"></path><path d="M10 19h4"></path></svg><span class="notification-dot"></span>
             </button>
             <span class="avatar" aria-label="Administrator profile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"></circle><path d="M5.5 20c.7-4 3-6 6.5-6s5.8 2 6.5 6"></path></svg></span>
@@ -95,7 +95,7 @@
 
           <article class="panel activity-panel">
             <div class="panel-heading">
-              <div><p class="eyebrow">LIVE FEED</p><h2>Recent activity</h2></div>
+              <div><p class="eyebrow">SAMPLE DATA</p><h2>Recent activity</h2></div>
             </div>
             <ol class="activity-list">
               <li><span class="activity-dot green"></span><div><strong>Stock received</strong><p>USB-C Cable · +40 units</p><time>12 min ago</time></div></li>
@@ -172,14 +172,14 @@
 
     <dialog id="restock-dialog">
       <form method="dialog" id="restock-form">
-        <button class="dialog-close" value="cancel" aria-label="Close dialog">×</button>
+        <button class="dialog-close" value="cancel" formnovalidate aria-label="Close dialog">×</button>
         <p class="eyebrow">CREATE REQUEST</p>
         <h2>Restock <span id="dialog-item">item</span></h2>
-        <p class="dialog-copy">Review the quantity before creating this restock request.</p>
+        <p class="dialog-copy">This is a simulation. No order will be sent to a supplier.</p>
         <label for="restock-quantity">Quantity</label>
         <input id="restock-quantity" type="number" min="1" value="20" required>
         <div class="dialog-actions">
-          <button class="cancel-button" value="cancel">Cancel</button>
+          <button class="cancel-button" value="cancel" formnovalidate>Cancel</button>
           <button class="confirm-button" id="confirm-restock" value="default">Create request</button>
         </div>
       </form>
