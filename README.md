@@ -1,5 +1,7 @@
 # AutoStock · Inventory and restocking
 
+[Try the inventory demo](https://anas-al-munyah-demos.anas-aboud.chatgpt.site/autostock/) · [Browser tests](https://github.com/Anas-Aboud/autostock-system-analysis/actions/workflows/tests.yml)
+
 How should staff know which products need attention and how much to reorder? This university systems-analysis project follows the decision from a stock-level change to a proposed supplier request.
 
 **My role on the team** was to write the [functional and non-functional requirements](docs/requirements.png), create the [event table](docs/event-table.png) and [UML use case diagram](docs/use-case-diagram.png), and design the [Figma screens](docs/figma-overview.png) for monitoring stock and restocking.
@@ -10,7 +12,7 @@ The original submission was a design and analysis project. The later HTML, CSS a
 
 ![Dashboard showing stock alerts and the restock queue](docs/ui-preview.png)
 
-1. Open [index.html](index.html) locally and choose **Critical** in the restock queue.
+1. Open the demo or [index.html](index.html) locally and choose **Critical** in the restock queue.
 2. Select **Restock** for the USB-C cable. The example shows 6 units in stock and a target of 50, so the dialog suggests 44.
 3. Change the quantity and create a simulated request. The page displays a confirmation. No supplier receives an order and no stock level changes.
 
